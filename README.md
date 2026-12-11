@@ -25,7 +25,7 @@ This repository analyzes how sustained consumer price inflation (measured as a 4
 
 Due to GitHub file-size limits (specifically the full V-Dem v16 dataset), raw data files are stored in Google Drive and excluded from version control via `.gitignore`:
 
-* **Google Drive Data Folder:** `[Here]`(https://drive.google.com/drive/folders/1hFDFi88RbuHl6AFrE6-g3zvk94oFRDMq?usp=sharing)
+* **Google Drive Data Folder:** [Here](https://drive.google.com/drive/folders/1hFDFi88RbuHl6AFrE6-g3zvk94oFRDMq?usp=sharing)
 
 To reproduce the analysis locally, download the contents of the Google Drive folder into the local `data/` directory so the following four raw files are present:
 1. `data/presidential_elections_v2.dta` — National Elections Database (NED) presidential election returns
