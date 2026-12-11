@@ -11,12 +11,13 @@ This repository analyzes how sustained consumer price inflation (measured as a 4
 ├── requirements.txt
 ├── .gitignore
 ├── code/
-│   ├── utils.py                 # Shared helper functions and ISO3C country mappings
-│   ├── 01_clean_merge.py        # Data ingestion, ISO3C alignment, merging, and variable construction
-│   ├── 02_descriptive_figs.py   # Summary statistics, time-trend panels, and global choropleth maps
-│   └── 03_modeling.py           # Clustered OLS/LPM/Probit regressions, LOOCV robustness, and GAMs
-├── data/                        # Raw and cleaned datasets (raw files hosted externally via Google Drive)
-└── output/                      # Generated figures (.png)
+│   ├── utils.py                    # Shared helper functions and ISO3C country mappings
+│   ├── ElectionInflationProj.ipynb # Jupyter notebook with consolidated code. 
+│   ├── 01_clean_merge.py           # Data ingestion, ISO3C alignment, merging, and variable construction
+│   ├── 02_descriptive_figs.py      # Summary statistics, time-trend panels, and global choropleth maps
+│   └── 03_modeling.py              # Clustered OLS/LPM/Probit regressions, LOOCV robustness, and GAMs
+├── data/                           # Raw and cleaned datasets (raw files hosted externally via Google Drive)
+└── output/                         # Generated figures (.png)
 ```
 
 ---
