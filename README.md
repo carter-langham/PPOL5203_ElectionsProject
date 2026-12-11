@@ -15,7 +15,7 @@ This repository analyzes how sustained consumer price inflation (measured as a 4
 │   ├── 01_clean_merge.py        # Data ingestion, ISO3C alignment, merging, and variable construction
 │   ├── 02_descriptive_figs.py   # Summary statistics, time-trend panels, and global choropleth maps
 │   └── 03_modeling.py           # Clustered OLS/LPM/Probit regressions, LOOCV robustness, and GAMs
-├── data/                        # Raw and cleaned datasets (raw files hosted externally via Drop Box)
+├── data/                        # Raw and cleaned datasets (raw files hosted externally via Google Drive)
 └── output/                      # Generated figures (.png)
 ```
 
@@ -88,7 +88,9 @@ All scripts should be executed from the **repository root directory** in numeric
 # 1. Install required packages
 pip install -r requirements.txt
 
-# 2. Run the pipeline in order from the repository root
+# 2. Make sure data has been downloaded and put in data/ directory.
+
+# 3. Run the pipeline in order from the repository root
 python code/01_clean_merge.py
 python code/02_descriptive_figs.py
 python code/03_modeling.py
